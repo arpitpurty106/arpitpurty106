@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arpit%20Purty&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%7C%20Full-Stack%20%7C%20AI%20%26%20Data%20Engineering&descSize=18&descAlignY=58" width="100%" alt="Arpit Purty" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=I+build+practical%2C+working+software;React+%7C+Next.js+%7C+FastAPI+%7C+Python;Data+pipelines+with+SQL+and+Airflow;Solving+DSA+problems+in+Java" alt="Typing intro" />
 
 <br/>
